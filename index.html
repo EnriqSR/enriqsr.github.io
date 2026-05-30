@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrique Sobrino — Arquitectura</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="site-name">E.S.R.</a>
+        <nav>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-tag">ARQ · URJC · 2026</div>
+            <h1>Enrique<br>Sobrino<br>Reboto</h1>
+            <div class="hero-sub">
+                <span>Grado en Fundamentos de la Arquitectura</span>
+                <span>Universidad Rey Juan Carlos &mdash; 4.º Curso</span>
+            </div>
+            <div class="hero-scroll">↓</div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos">
+            <div class="section-meta">
+                <span class="section-index">02</span>
+                <span class="section-title">Proyectos</span>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Aquí irán los proyectos. Duplica este bloque para cada uno. -->
+                <div class="project-card placeholder">
+                    <div class="project-top">
+                        <span class="project-num">—</span>
+                        <span class="project-year">—</span>
+                    </div>
+                    <div class="project-img-placeholder"></div>
+                    <div class="project-info">
+                        <p class="project-name">Portfolio en desarrollo</p>
+                        <p class="project-desc">Los proyectos se publicarán próximamente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto">
+            <div class="section-meta">
+                <span class="section-index">03</span>
+                <span class="section-title">Contacto</span>
+            </div>
+            <div class="contact-block">
+                <p class="contact-label">Correo electrónico</p>
+                <a href="mailto:enrique.sobrino.sr@gmail.com" class="contact-email">
+                    enrique.sobrino.sr@gmail.com
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <span>Enrique Sobrino Reboto</span>
+        <span class="footer-right">Madrid &nbsp;·&nbsp; España &nbsp;·&nbsp; <span id="year"></span></span>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
